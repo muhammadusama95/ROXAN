@@ -6,4 +6,5 @@
 **/.env.local
 **/.vercel/
 **/*.tsbuildinfo
+./claude
 .DS_Store
